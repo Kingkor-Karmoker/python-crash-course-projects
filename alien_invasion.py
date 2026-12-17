@@ -1,0 +1,20 @@
+# project:
+import pygame
+import sys
+
+class AlienInvasion:
+    def __init__(self):
+        self.screen = pygame.display.set_mode((900, 800))
+        pygame.display.set_caption("Alien Invasion")
+
+    def run_game(self):
+        while True:
+            for event in pygame.event.get():
+                if event.type == pygame.QUIT:
+                    sys.exit()
+
+            pygame.display.flip()
+
+if __name__ == "__main__":
+    alien = AlienInvasion()
+    alien.run_game()
