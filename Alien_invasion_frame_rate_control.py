@@ -7,7 +7,7 @@ class AlienInvasion:
     def __init__(self):
         self.screen = pygame.display.set_mode((900, 800))
         pygame.display.set_caption("Alien Invasion")
-        self.clock = pygame.time.Clock()
+        self.clock = pygame.time.Clock() # creating instance/object of class clock from pygame to control the fps rate
 
     def run_game(self):
         while True:
